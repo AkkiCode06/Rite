@@ -1,55 +1,29 @@
-//
-//  ContentView.swift
-//  Rite
-//
-//  Created by Akshat Barjatya on 21/05/2026.
-//
-
 import SwiftUI
 import SwiftData
 
 struct ContentView: View {
+    @EnvironmentObject private var appState: AppState
     @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
 
     var body: some View {
-        NavigationSplitView {
-            List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
-                    } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
+        Group {
+            if appState.isOnboardingComplete {
+                MainTabView()
+                    .sheet(isPresented: $appState.showRiteGate) {
+                        RitualGateView()
                     }
-                }
-                .onDelete(perform: deleteItems)
+            } else {
+                OnboardingView(onboardingComplete: $appState.isOnboardingComplete)
             }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
-                }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
-                    }
-                }
-            }
-        } detail: {
-            Text("Select an item")
         }
-    }
-
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
+        .task {
+            // Configure the JournalManager with SwiftData context
+            JournalManager.shared.configure(context: modelContext)
         }
-    }
-
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
+        .onOpenURL { url in
+            // Handle deep link from shield action or widget
+            if url.scheme == "rite" && url.host == "gate" {
+                appState.showRiteGate = true
             }
         }
     }
@@ -57,5 +31,9 @@ struct ContentView: View {
 
 #Preview {
     ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
+        .modelContainer(for: [RiteEntry.self], inMemory: true)
+        .environmentObject(AppState())
+        .environmentObject(RiteStore.shared)
+        .environmentObject(SessionManager.shared)
+        .environmentObject(AuthorizationManager())
 }

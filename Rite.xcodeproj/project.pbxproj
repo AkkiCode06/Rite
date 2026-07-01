@@ -6,133 +6,738 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		062A6ED6135C2EBD23FD2D3D /* CustomRiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C77C4E93865209FE29E51B0 /* CustomRiteView.swift */; };
+		124F2374177B98C6E4E73950 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC9826AFA83A3A062A85FA7 /* StatsView.swift */; };
+		145621C1D51167FF951D080D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61759D8283A55F23913F2BD8 /* ContentView.swift */; };
+		15CEF2F2F8C439EF3B5F6199 /* JournalManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2FBECFC66281A7BA8BCAF7E /* JournalManager.swift */; };
+		171BF08B73237FB6E3D5DD32 /* RiteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F1C3ECC28F5DC00AB75350 /* RiteApp.swift */; };
+		1BE75208E76061EAB37D4176 /* FocusScheduleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B98A25C3171AD9FBDC05FA6 /* FocusScheduleManager.swift */; };
+		21CE1907A89D42C119DDB248 /* ColdRiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E57B52AECBD5FB34CE1AC54 /* ColdRiteView.swift */; };
+		24CF3BE5C515DA4B73C5093C /* QRRiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A611A3689CBDF4D467C4A0 /* QRRiteView.swift */; };
+		32126B79D2A720CEF38A4725 /* RiteButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE609A9E3FA5BB6E6BCE170A /* RiteButtons.swift */; };
+		34B4E274FE440895D3AE5CC3 /* RiteLiveActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5F2E6F407E79458C1B9E1DF /* RiteLiveActivityView.swift */; };
+		3D7ABD19C8CA5E49EF20BF68 /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1AF549B9318361072F842A2 /* LiveActivityManager.swift */; };
+		3EA498425E0166D30CAAD0DD /* MotionRiteManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1AF3773967EA15B843BD6AB /* MotionRiteManager.swift */; };
+		3FE2B1F983D3B3F72B91A073 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDB1449EB3C59945DE363533 /* OnboardingView.swift */; };
+		4700452A3EF34FCA4F759215 /* RiteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32C5A7CB7FAD37AFFCE309E5 /* RiteStore.swift */; };
+		4C5F34347BF314EEB67FD47F /* IntentTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68E57661E5AE0615BCEEFFB0 /* IntentTag.swift */; };
+		4EEA4A3CA387E58E21E971AA /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20F495ABB527750FB7209B81 /* MainTabView.swift */; };
+		50EA553BE77CA3BD5D034668 /* RiteShieldConfigurationExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E453565F9B155B4BE2FEFF4E /* RiteShieldConfigurationExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		52C60582F4174C8657DB4407 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16155D3BF17223AC2412C2A8 /* DashboardView.swift */; };
+		53B1D36FCF3AAEE5586AC5F5 /* ActiveRiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2FB13BB1BA9FD559304721 /* ActiveRiteView.swift */; };
+		53E752E7B078C4A08535F615 /* RiteTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D400B1F2D8792D3D3DEA515 /* RiteTypography.swift */; };
+		58492B83DD046B0C2B93D1BC /* RiteLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5582FC9E36611956EE3DCBE8 /* RiteLiveActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		65D839B264FA71F7E3FF8F3D /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34691B4F9231EF2BF41996C2 /* SessionManager.swift */; };
+		6C0E1D1D4619A14DD1636E92 /* RiteEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3452A79759280AEB21D48133 /* RiteEntry.swift */; };
+		6C505747E09A84EE3DEB33FE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6213B2105AE5A14BB725475B /* Assets.xcassets */; };
+		6E14C04833EB8B9E740BEE5B /* RiteType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F49732E34871DCDFF2F0B9C7 /* RiteType.swift */; };
+		712223344C366DC98CA96B8A /* RiteWidgetExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4BFFEF323BF59507350D3EA /* RiteWidgetExtension.swift */; };
+		7DF5B3A5698F5E6FD0361ACB /* HapticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 565DE1173C99982114945BC2 /* HapticsService.swift */; };
+		912AC0807EF08457DA0400A4 /* BodyDoubleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D81E360FDB5F0F83A0019F /* BodyDoubleView.swift */; };
+		9140B4B0108B3C47181D02CE /* RiteDeviceActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3EDABA6C9863286F56EF0106 /* RiteDeviceActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		93D81B5C50683485E8FB51FA /* RiteSessionAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197CFA096ABCC77BE5433885 /* RiteSessionAttributes.swift */; };
+		9F03C7BEC7A5668E2DAD26BA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8EAADC3845CFAA30232E32 /* SettingsView.swift */; };
+		A2EDE12E93C4F2480D6808BC /* RitualGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E38F0F663F92347126236026 /* RitualGateView.swift */; };
+		A9495B621F015683851D6537 /* RiteWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3B3216973ECBE1F1FB7AA932 /* RiteWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AF2F2AA250BABF84C62F8C9F /* BreathRiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0B11B8BC62BC6771D7B5C3 /* BreathRiteView.swift */; };
+		AF99EF0F73BA7CD5B4B30801 /* RiteDeviceActivityExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98EE15C14BB149A5BEDE6432 /* RiteDeviceActivityExtension.swift */; };
+		BCD976ECA7C88F7083CFF8B1 /* ShieldActionExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB463E36ECEA4387C5029E10 /* ShieldActionExtension.swift */; };
+		BD4739A2961DE0C5613F68E4 /* RitePlus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 638C9F85208A8A21CEC63831 /* RitePlus.swift */; };
+		C091DE20D62A0D1F24392D3F /* WalletManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFDCDB700422558FD495121 /* WalletManager.swift */; };
+		C688BA916D65D0ED5C029862 /* StepRiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91A92E9813C00B8E555EBF47 /* StepRiteView.swift */; };
+		CE90D35FCE5CF57B17A9AC07 /* RiteSessionAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197CFA096ABCC77BE5433885 /* RiteSessionAttributes.swift */; };
+		EA27E9F05F75F0BA920B38E0 /* RiteAnimations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D21A9E27E21DDEC8593F133 /* RiteAnimations.swift */; };
+		EA67D4648987069D82393FA8 /* AuthorizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8344A30572B00D23B6114B1 /* AuthorizationManager.swift */; };
+		F27E64078C4B162B208465A3 /* RiteShieldActionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 63F92DD7AD0A0CD77EA2CBA1 /* RiteShieldActionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F5CB8A195466FC547A849C88 /* WriteRiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4BD6C9797AAA1CDCD26645 /* WriteRiteView.swift */; };
+		F9FB4797E183397203AE04F0 /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F1C0F9F2AFEEDB83ADF355D /* ShieldConfigurationExtension.swift */; };
+		FD411AFB6ACF96959A06DA9C /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41B468847EDD7BBBE0FA4320 /* AppState.swift */; };
+		FF40A7D015CA07CF9B676BFD /* RiteColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 642A48B0C846A5EF5DD68D40 /* RiteColors.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5BA8CC4600B736536F126943 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB7C687DD2E156E7D7301955 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 35849A8ACBEB1080F1D7F506;
+			remoteInfo = RiteDeviceActivityExtension;
+		};
+		6E0C0C614AC5C4DA05425667 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB7C687DD2E156E7D7301955 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE7DB50B7FA5715110F33080;
+			remoteInfo = RiteShieldActionExtension;
+		};
+		DC63DF5D028D24D814F7B18A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB7C687DD2E156E7D7301955 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E81CC4B41C3EC11934101A4B;
+			remoteInfo = RiteShieldConfigurationExtension;
+		};
+		E67BDEF467529C0A5DC8F0D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB7C687DD2E156E7D7301955 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B1E5DE505E3C6BBFF6453AD8;
+			remoteInfo = RiteWidgetExtension;
+		};
+		EFBCE77D0B68CBA0827E1544 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB7C687DD2E156E7D7301955 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3BD999791EFB835AE30C7094;
+			remoteInfo = RiteLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BB8BE8C33DFAD2267A504074 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				50EA553BE77CA3BD5D034668 /* RiteShieldConfigurationExtension.appex in Embed Foundation Extensions */,
+				F27E64078C4B162B208465A3 /* RiteShieldActionExtension.appex in Embed Foundation Extensions */,
+				9140B4B0108B3C47181D02CE /* RiteDeviceActivityExtension.appex in Embed Foundation Extensions */,
+				A9495B621F015683851D6537 /* RiteWidgetExtension.appex in Embed Foundation Extensions */,
+				58492B83DD046B0C2B93D1BC /* RiteLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		6D5C77842FBF55A20033DB9E /* Rite.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rite.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		16155D3BF17223AC2412C2A8 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		197CFA096ABCC77BE5433885 /* RiteSessionAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteSessionAttributes.swift; sourceTree = "<group>"; };
+		1D05B955AE85475F71FFDFE7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1EFDCDB700422558FD495121 /* WalletManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletManager.swift; sourceTree = "<group>"; };
+		20F495ABB527750FB7209B81 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		2AC36065EFB362F711063CF7 /* Rite.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Rite.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B98A25C3171AD9FBDC05FA6 /* FocusScheduleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusScheduleManager.swift; sourceTree = "<group>"; };
+		2D400B1F2D8792D3D3DEA515 /* RiteTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteTypography.swift; sourceTree = "<group>"; };
+		2E2FB13BB1BA9FD559304721 /* ActiveRiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRiteView.swift; sourceTree = "<group>"; };
+		32C5A7CB7FAD37AFFCE309E5 /* RiteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteStore.swift; sourceTree = "<group>"; };
+		3452A79759280AEB21D48133 /* RiteEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteEntry.swift; sourceTree = "<group>"; };
+		34691B4F9231EF2BF41996C2 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		3B3216973ECBE1F1FB7AA932 /* RiteWidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RiteWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3DC9826AFA83A3A062A85FA7 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		3E57B52AECBD5FB34CE1AC54 /* ColdRiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColdRiteView.swift; sourceTree = "<group>"; };
+		3EDABA6C9863286F56EF0106 /* RiteDeviceActivityExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RiteDeviceActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		41B468847EDD7BBBE0FA4320 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		53D81E360FDB5F0F83A0019F /* BodyDoubleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyDoubleView.swift; sourceTree = "<group>"; };
+		5582FC9E36611956EE3DCBE8 /* RiteLiveActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RiteLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		565DE1173C99982114945BC2 /* HapticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsService.swift; sourceTree = "<group>"; };
+		5C77C4E93865209FE29E51B0 /* CustomRiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomRiteView.swift; sourceTree = "<group>"; };
+		5F0B11B8BC62BC6771D7B5C3 /* BreathRiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathRiteView.swift; sourceTree = "<group>"; };
+		61759D8283A55F23913F2BD8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6213B2105AE5A14BB725475B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		638C9F85208A8A21CEC63831 /* RitePlus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RitePlus.swift; sourceTree = "<group>"; };
+		63F92DD7AD0A0CD77EA2CBA1 /* RiteShieldActionExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RiteShieldActionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		642A48B0C846A5EF5DD68D40 /* RiteColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteColors.swift; sourceTree = "<group>"; };
+		68E57661E5AE0615BCEEFFB0 /* IntentTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentTag.swift; sourceTree = "<group>"; };
+		7924C1C8993043B4EFF30427 /* Rite.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Rite.entitlements; sourceTree = "<group>"; };
+		7B8EAADC3845CFAA30232E32 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7D21A9E27E21DDEC8593F133 /* RiteAnimations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteAnimations.swift; sourceTree = "<group>"; };
+		7E4BD6C9797AAA1CDCD26645 /* WriteRiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WriteRiteView.swift; sourceTree = "<group>"; };
+		7F1C0F9F2AFEEDB83ADF355D /* ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldConfigurationExtension.swift; sourceTree = "<group>"; };
+		8021CB62A06B86111BB6783A /* RiteWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RiteWidgetExtension.entitlements; sourceTree = "<group>"; };
+		91A92E9813C00B8E555EBF47 /* StepRiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepRiteView.swift; sourceTree = "<group>"; };
+		98EE15C14BB149A5BEDE6432 /* RiteDeviceActivityExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteDeviceActivityExtension.swift; sourceTree = "<group>"; };
+		9B290DE356A49C7605C1BB42 /* RiteShieldActionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RiteShieldActionExtension.entitlements; sourceTree = "<group>"; };
+		A3C29386CA537020954CFF3A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A99FAE47947555594DDE88CB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B5F2E6F407E79458C1B9E1DF /* RiteLiveActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteLiveActivityView.swift; sourceTree = "<group>"; };
+		BA84DDC119DB6C3566024CA7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BB463E36ECEA4387C5029E10 /* ShieldActionExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldActionExtension.swift; sourceTree = "<group>"; };
+		BDA44D2524DD050330EBF107 /* RiteShieldConfigurationExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RiteShieldConfigurationExtension.entitlements; sourceTree = "<group>"; };
+		C1AF3773967EA15B843BD6AB /* MotionRiteManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionRiteManager.swift; sourceTree = "<group>"; };
+		C1AF549B9318361072F842A2 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		CDB1449EB3C59945DE363533 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		DE609A9E3FA5BB6E6BCE170A /* RiteButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteButtons.swift; sourceTree = "<group>"; };
+		E0F1C3ECC28F5DC00AB75350 /* RiteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteApp.swift; sourceTree = "<group>"; };
+		E38F0F663F92347126236026 /* RitualGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RitualGateView.swift; sourceTree = "<group>"; };
+		E453565F9B155B4BE2FEFF4E /* RiteShieldConfigurationExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RiteShieldConfigurationExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4A611A3689CBDF4D467C4A0 /* QRRiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRRiteView.swift; sourceTree = "<group>"; };
+		E53E3C21D94A3A124D426A38 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E8344A30572B00D23B6114B1 /* AuthorizationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthorizationManager.swift; sourceTree = "<group>"; };
+		F2FBECFC66281A7BA8BCAF7E /* JournalManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalManager.swift; sourceTree = "<group>"; };
+		F49732E34871DCDFF2F0B9C7 /* RiteType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteType.swift; sourceTree = "<group>"; };
+		F4BFFEF323BF59507350D3EA /* RiteWidgetExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiteWidgetExtension.swift; sourceTree = "<group>"; };
+		F4C92F78AB11972E0003F7D5 /* RiteLiveActivity.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RiteLiveActivity.entitlements; sourceTree = "<group>"; };
+		FE16176DAAB4E4EFC19CDADF /* RiteDeviceActivityExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RiteDeviceActivityExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		6D5C77862FBF55A20033DB9E /* Rite */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
+/* Begin PBXGroup section */
+		08207FF361EF95C85B3C6938 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				CDB1449EB3C59945DE363533 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		08D57493527C5591834E2505 /* RiteLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				E53E3C21D94A3A124D426A38 /* Info.plist */,
+				F4C92F78AB11972E0003F7D5 /* RiteLiveActivity.entitlements */,
+				B5F2E6F407E79458C1B9E1DF /* RiteLiveActivityView.swift */,
+				197CFA096ABCC77BE5433885 /* RiteSessionAttributes.swift */,
+			);
+			path = RiteLiveActivity;
+			sourceTree = "<group>";
+		};
+		099C47B236203338B247F8A3 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				20F495ABB527750FB7209B81 /* MainTabView.swift */,
+				E77E33F5B76AD9EF95836235 /* Dashboard */,
+				08207FF361EF95C85B3C6938 /* Onboarding */,
+				E5ADD308B71D963FE357B95D /* RiteGate */,
+				7975BA7B698EBA6BF4017333 /* Settings */,
+				F731C0E091C39E26EE1AB35D /* Stats */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		12D3D44606E093CA49C1757D /* Rite */ = {
+			isa = PBXGroup;
+			children = (
+				41B468847EDD7BBBE0FA4320 /* AppState.swift */,
+				6213B2105AE5A14BB725475B /* Assets.xcassets */,
+				61759D8283A55F23913F2BD8 /* ContentView.swift */,
+				7924C1C8993043B4EFF30427 /* Rite.entitlements */,
+				E0F1C3ECC28F5DC00AB75350 /* RiteApp.swift */,
+				DE1C01869A02BC4FB89CF7DC /* DesignSystem */,
+				099C47B236203338B247F8A3 /* Features */,
+				7B077EAE8EAF27FDDE064520 /* Models */,
+				3436974477A22D136508038B /* Services */,
+			);
 			path = Rite;
 			sourceTree = "<group>";
 		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
-/* Begin PBXFrameworksBuildPhase section */
-		6D5C77812FBF55A20033DB9E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXFrameworksBuildPhase section */
-
-/* Begin PBXGroup section */
-		6D5C777B2FBF55A10033DB9E = {
+		3436974477A22D136508038B /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				6D5C77862FBF55A20033DB9E /* Rite */,
-				6D5C77852FBF55A20033DB9E /* Products */,
+				E8344A30572B00D23B6114B1 /* AuthorizationManager.swift */,
+				2B98A25C3171AD9FBDC05FA6 /* FocusScheduleManager.swift */,
+				565DE1173C99982114945BC2 /* HapticsService.swift */,
+				F2FBECFC66281A7BA8BCAF7E /* JournalManager.swift */,
+				C1AF549B9318361072F842A2 /* LiveActivityManager.swift */,
+				C1AF3773967EA15B843BD6AB /* MotionRiteManager.swift */,
+				32C5A7CB7FAD37AFFCE309E5 /* RiteStore.swift */,
+				34691B4F9231EF2BF41996C2 /* SessionManager.swift */,
+				1EFDCDB700422558FD495121 /* WalletManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4617FD08FEDD7EAEE72E8A21 /* RiteDeviceActivityExtension */ = {
+			isa = PBXGroup;
+			children = (
+				1D05B955AE85475F71FFDFE7 /* Info.plist */,
+				FE16176DAAB4E4EFC19CDADF /* RiteDeviceActivityExtension.entitlements */,
+				98EE15C14BB149A5BEDE6432 /* RiteDeviceActivityExtension.swift */,
+			);
+			path = RiteDeviceActivityExtension;
+			sourceTree = "<group>";
+		};
+		6EAB41EEEAE68E71B800D5A2 /* Rites */ = {
+			isa = PBXGroup;
+			children = (
+				53D81E360FDB5F0F83A0019F /* BodyDoubleView.swift */,
+				5F0B11B8BC62BC6771D7B5C3 /* BreathRiteView.swift */,
+				3E57B52AECBD5FB34CE1AC54 /* ColdRiteView.swift */,
+				5C77C4E93865209FE29E51B0 /* CustomRiteView.swift */,
+				E4A611A3689CBDF4D467C4A0 /* QRRiteView.swift */,
+				91A92E9813C00B8E555EBF47 /* StepRiteView.swift */,
+				7E4BD6C9797AAA1CDCD26645 /* WriteRiteView.swift */,
+			);
+			path = Rites;
+			sourceTree = "<group>";
+		};
+		7975BA7B698EBA6BF4017333 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				7B8EAADC3845CFAA30232E32 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		7B077EAE8EAF27FDDE064520 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				68E57661E5AE0615BCEEFFB0 /* IntentTag.swift */,
+				3452A79759280AEB21D48133 /* RiteEntry.swift */,
+				638C9F85208A8A21CEC63831 /* RitePlus.swift */,
+				F49732E34871DCDFF2F0B9C7 /* RiteType.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B33CB4D5DD01354B54CA3F36 /* RiteShieldActionExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A3C29386CA537020954CFF3A /* Info.plist */,
+				9B290DE356A49C7605C1BB42 /* RiteShieldActionExtension.entitlements */,
+				BB463E36ECEA4387C5029E10 /* ShieldActionExtension.swift */,
+			);
+			path = RiteShieldActionExtension;
+			sourceTree = "<group>";
+		};
+		BAFA4D472D5A67F3519B481C /* RiteShieldConfigurationExtension */ = {
+			isa = PBXGroup;
+			children = (
+				BA84DDC119DB6C3566024CA7 /* Info.plist */,
+				BDA44D2524DD050330EBF107 /* RiteShieldConfigurationExtension.entitlements */,
+				7F1C0F9F2AFEEDB83ADF355D /* ShieldConfigurationExtension.swift */,
+			);
+			path = RiteShieldConfigurationExtension;
+			sourceTree = "<group>";
+		};
+		C8C24FC1EF8ADE808C21F2E1 /* RiteWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A99FAE47947555594DDE88CB /* Info.plist */,
+				8021CB62A06B86111BB6783A /* RiteWidgetExtension.entitlements */,
+				F4BFFEF323BF59507350D3EA /* RiteWidgetExtension.swift */,
+			);
+			path = RiteWidgetExtension;
+			sourceTree = "<group>";
+		};
+		CFA2F66D76888AFBF3940DD1 = {
+			isa = PBXGroup;
+			children = (
+				12D3D44606E093CA49C1757D /* Rite */,
+				4617FD08FEDD7EAEE72E8A21 /* RiteDeviceActivityExtension */,
+				08D57493527C5591834E2505 /* RiteLiveActivity */,
+				B33CB4D5DD01354B54CA3F36 /* RiteShieldActionExtension */,
+				BAFA4D472D5A67F3519B481C /* RiteShieldConfigurationExtension */,
+				C8C24FC1EF8ADE808C21F2E1 /* RiteWidgetExtension */,
+				EAFAFBC04B0B19DFCEE5862E /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		6D5C77852FBF55A20033DB9E /* Products */ = {
+		DE1C01869A02BC4FB89CF7DC /* DesignSystem */ = {
 			isa = PBXGroup;
 			children = (
-				6D5C77842FBF55A20033DB9E /* Rite.app */,
+				7D21A9E27E21DDEC8593F133 /* RiteAnimations.swift */,
+				DE609A9E3FA5BB6E6BCE170A /* RiteButtons.swift */,
+				642A48B0C846A5EF5DD68D40 /* RiteColors.swift */,
+				2D400B1F2D8792D3D3DEA515 /* RiteTypography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		E5ADD308B71D963FE357B95D /* RiteGate */ = {
+			isa = PBXGroup;
+			children = (
+				2E2FB13BB1BA9FD559304721 /* ActiveRiteView.swift */,
+				E38F0F663F92347126236026 /* RitualGateView.swift */,
+				6EAB41EEEAE68E71B800D5A2 /* Rites */,
+			);
+			path = RiteGate;
+			sourceTree = "<group>";
+		};
+		E77E33F5B76AD9EF95836235 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				16155D3BF17223AC2412C2A8 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		EAFAFBC04B0B19DFCEE5862E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2AC36065EFB362F711063CF7 /* Rite.app */,
+				3EDABA6C9863286F56EF0106 /* RiteDeviceActivityExtension.appex */,
+				5582FC9E36611956EE3DCBE8 /* RiteLiveActivity.appex */,
+				63F92DD7AD0A0CD77EA2CBA1 /* RiteShieldActionExtension.appex */,
+				E453565F9B155B4BE2FEFF4E /* RiteShieldConfigurationExtension.appex */,
+				3B3216973ECBE1F1FB7AA932 /* RiteWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F731C0E091C39E26EE1AB35D /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				3DC9826AFA83A3A062A85FA7 /* StatsView.swift */,
+			);
+			path = Stats;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		6D5C77832FBF55A20033DB9E /* Rite */ = {
+		35849A8ACBEB1080F1D7F506 /* RiteDeviceActivityExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6D5C77912FBF55A50033DB9E /* Build configuration list for PBXNativeTarget "Rite" */;
+			buildConfigurationList = 497E98B82CF0B4A3E36BCB27 /* Build configuration list for PBXNativeTarget "RiteDeviceActivityExtension" */;
 			buildPhases = (
-				6D5C77802FBF55A20033DB9E /* Sources */,
-				6D5C77812FBF55A20033DB9E /* Frameworks */,
-				6D5C77822FBF55A20033DB9E /* Resources */,
+				AFD76697E1EF2DE3B6808B2A /* Sources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				6D5C77862FBF55A20033DB9E /* Rite */,
+			name = RiteDeviceActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = RiteDeviceActivityExtension;
+			productReference = 3EDABA6C9863286F56EF0106 /* RiteDeviceActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		3BD999791EFB835AE30C7094 /* RiteLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69E2D43BC1BA5AB03563A8DE /* Build configuration list for PBXNativeTarget "RiteLiveActivity" */;
+			buildPhases = (
+				0B33F8BB644B6FF09CEBAF47 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RiteLiveActivity;
+			packageProductDependencies = (
+			);
+			productName = RiteLiveActivity;
+			productReference = 5582FC9E36611956EE3DCBE8 /* RiteLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		82EA4D6D3973740E851D991B /* Rite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74F6D7FCDC1EC94CCC15520E /* Build configuration list for PBXNativeTarget "Rite" */;
+			buildPhases = (
+				AA87EED5B2873345959A714B /* Sources */,
+				263C77DD21899C406864178D /* Resources */,
+				BB8BE8C33DFAD2267A504074 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				016F395AB353B2FCFBAEFD28 /* PBXTargetDependency */,
+				6816FFC75F2F85087F488343 /* PBXTargetDependency */,
+				E4751E8EC2143AC56C8DA8C9 /* PBXTargetDependency */,
+				8AFCD48FCFFEB5167D253841 /* PBXTargetDependency */,
+				B0CA3EEF95E8AD0056490279 /* PBXTargetDependency */,
 			);
 			name = Rite;
 			packageProductDependencies = (
 			);
 			productName = Rite;
-			productReference = 6D5C77842FBF55A20033DB9E /* Rite.app */;
+			productReference = 2AC36065EFB362F711063CF7 /* Rite.app */;
 			productType = "com.apple.product-type.application";
+		};
+		B1E5DE505E3C6BBFF6453AD8 /* RiteWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13C0A8B89036B34A337B72B8 /* Build configuration list for PBXNativeTarget "RiteWidgetExtension" */;
+			buildPhases = (
+				A25BBCC9263CCC3CF01868A3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RiteWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = RiteWidgetExtension;
+			productReference = 3B3216973ECBE1F1FB7AA932 /* RiteWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		CE7DB50B7FA5715110F33080 /* RiteShieldActionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 75C0B9EB56159B23041F2F7B /* Build configuration list for PBXNativeTarget "RiteShieldActionExtension" */;
+			buildPhases = (
+				1D3FCDC3C5F6E056B97EB12E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RiteShieldActionExtension;
+			packageProductDependencies = (
+			);
+			productName = RiteShieldActionExtension;
+			productReference = 63F92DD7AD0A0CD77EA2CBA1 /* RiteShieldActionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E81CC4B41C3EC11934101A4B /* RiteShieldConfigurationExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C56CE8B731C4D8F0F61E707E /* Build configuration list for PBXNativeTarget "RiteShieldConfigurationExtension" */;
+			buildPhases = (
+				21FD8732713E5325E76B937D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RiteShieldConfigurationExtension;
+			packageProductDependencies = (
+			);
+			productName = RiteShieldConfigurationExtension;
+			productReference = E453565F9B155B4BE2FEFF4E /* RiteShieldConfigurationExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		6D5C777C2FBF55A10033DB9E /* Project object */ = {
+		EB7C687DD2E156E7D7301955 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2650;
-				LastUpgradeCheck = 2650;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
-					6D5C77832FBF55A20033DB9E = {
-						CreatedOnToolsVersion = 26.5;
+					82EA4D6D3973740E851D991B = {
+						DevelopmentTeam = "";
 					};
 				};
 			};
-			buildConfigurationList = 6D5C777F2FBF55A20033DB9E /* Build configuration list for PBXProject "Rite" */;
+			buildConfigurationList = 7476D5D6DDE68DF81BA7373B /* Build configuration list for PBXProject "Rite" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = 6D5C777B2FBF55A10033DB9E;
+			mainGroup = CFA2F66D76888AFBF3940DD1;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 6D5C77852FBF55A20033DB9E /* Products */;
+			productRefGroup = EAFAFBC04B0B19DFCEE5862E /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				6D5C77832FBF55A20033DB9E /* Rite */,
+				82EA4D6D3973740E851D991B /* Rite */,
+				35849A8ACBEB1080F1D7F506 /* RiteDeviceActivityExtension */,
+				3BD999791EFB835AE30C7094 /* RiteLiveActivity */,
+				CE7DB50B7FA5715110F33080 /* RiteShieldActionExtension */,
+				E81CC4B41C3EC11934101A4B /* RiteShieldConfigurationExtension */,
+				B1E5DE505E3C6BBFF6453AD8 /* RiteWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		6D5C77822FBF55A20033DB9E /* Resources */ = {
+		263C77DD21899C406864178D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6C505747E09A84EE3DEB33FE /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		6D5C77802FBF55A20033DB9E /* Sources */ = {
+		0B33F8BB644B6FF09CEBAF47 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				34B4E274FE440895D3AE5CC3 /* RiteLiveActivityView.swift in Sources */,
+				93D81B5C50683485E8FB51FA /* RiteSessionAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D3FCDC3C5F6E056B97EB12E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCD976ECA7C88F7083CFF8B1 /* ShieldActionExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		21FD8732713E5325E76B937D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9FB4797E183397203AE04F0 /* ShieldConfigurationExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A25BBCC9263CCC3CF01868A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				712223344C366DC98CA96B8A /* RiteWidgetExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA87EED5B2873345959A714B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				53B1D36FCF3AAEE5586AC5F5 /* ActiveRiteView.swift in Sources */,
+				FD411AFB6ACF96959A06DA9C /* AppState.swift in Sources */,
+				EA67D4648987069D82393FA8 /* AuthorizationManager.swift in Sources */,
+				912AC0807EF08457DA0400A4 /* BodyDoubleView.swift in Sources */,
+				AF2F2AA250BABF84C62F8C9F /* BreathRiteView.swift in Sources */,
+				21CE1907A89D42C119DDB248 /* ColdRiteView.swift in Sources */,
+				145621C1D51167FF951D080D /* ContentView.swift in Sources */,
+				062A6ED6135C2EBD23FD2D3D /* CustomRiteView.swift in Sources */,
+				52C60582F4174C8657DB4407 /* DashboardView.swift in Sources */,
+				1BE75208E76061EAB37D4176 /* FocusScheduleManager.swift in Sources */,
+				7DF5B3A5698F5E6FD0361ACB /* HapticsService.swift in Sources */,
+				4C5F34347BF314EEB67FD47F /* IntentTag.swift in Sources */,
+				15CEF2F2F8C439EF3B5F6199 /* JournalManager.swift in Sources */,
+				3D7ABD19C8CA5E49EF20BF68 /* LiveActivityManager.swift in Sources */,
+				4EEA4A3CA387E58E21E971AA /* MainTabView.swift in Sources */,
+				3EA498425E0166D30CAAD0DD /* MotionRiteManager.swift in Sources */,
+				3FE2B1F983D3B3F72B91A073 /* OnboardingView.swift in Sources */,
+				24CF3BE5C515DA4B73C5093C /* QRRiteView.swift in Sources */,
+				EA27E9F05F75F0BA920B38E0 /* RiteAnimations.swift in Sources */,
+				171BF08B73237FB6E3D5DD32 /* RiteApp.swift in Sources */,
+				32126B79D2A720CEF38A4725 /* RiteButtons.swift in Sources */,
+				FF40A7D015CA07CF9B676BFD /* RiteColors.swift in Sources */,
+				6C0E1D1D4619A14DD1636E92 /* RiteEntry.swift in Sources */,
+				BD4739A2961DE0C5613F68E4 /* RitePlus.swift in Sources */,
+				CE90D35FCE5CF57B17A9AC07 /* RiteSessionAttributes.swift in Sources */,
+				4700452A3EF34FCA4F759215 /* RiteStore.swift in Sources */,
+				6E14C04833EB8B9E740BEE5B /* RiteType.swift in Sources */,
+				53E752E7B078C4A08535F615 /* RiteTypography.swift in Sources */,
+				A2EDE12E93C4F2480D6808BC /* RitualGateView.swift in Sources */,
+				65D839B264FA71F7E3FF8F3D /* SessionManager.swift in Sources */,
+				9F03C7BEC7A5668E2DAD26BA /* SettingsView.swift in Sources */,
+				124F2374177B98C6E4E73950 /* StatsView.swift in Sources */,
+				C688BA916D65D0ED5C029862 /* StepRiteView.swift in Sources */,
+				C091DE20D62A0D1F24392D3F /* WalletManager.swift in Sources */,
+				F5CB8A195466FC547A849C88 /* WriteRiteView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFD76697E1EF2DE3B6808B2A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF99EF0F73BA7CD5B4B30801 /* RiteDeviceActivityExtension.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		016F395AB353B2FCFBAEFD28 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E81CC4B41C3EC11934101A4B /* RiteShieldConfigurationExtension */;
+			targetProxy = DC63DF5D028D24D814F7B18A /* PBXContainerItemProxy */;
+		};
+		6816FFC75F2F85087F488343 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE7DB50B7FA5715110F33080 /* RiteShieldActionExtension */;
+			targetProxy = 6E0C0C614AC5C4DA05425667 /* PBXContainerItemProxy */;
+		};
+		8AFCD48FCFFEB5167D253841 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B1E5DE505E3C6BBFF6453AD8 /* RiteWidgetExtension */;
+			targetProxy = E67BDEF467529C0A5DC8F0D0 /* PBXContainerItemProxy */;
+		};
+		B0CA3EEF95E8AD0056490279 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3BD999791EFB835AE30C7094 /* RiteLiveActivity */;
+			targetProxy = EFBCE77D0B68CBA0827E1544 /* PBXContainerItemProxy */;
+		};
+		E4751E8EC2143AC56C8DA8C9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 35849A8ACBEB1080F1D7F506 /* RiteDeviceActivityExtension */;
+			targetProxy = 5BA8CC4600B736536F126943 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		6D5C778F2FBF55A50033DB9E /* Debug */ = {
+		054A34359A37BA434F5488E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteWidgetExtension/RiteWidgetExtension.entitlements;
+				INFOPLIST_FILE = RiteWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteWidgetExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		07E671CB439933D5845D4A2F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteShieldActionExtension/RiteShieldActionExtension.entitlements;
+				INFOPLIST_FILE = RiteShieldActionExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteShieldActionExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0A7E9B078AF65EBE840566B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteDeviceActivityExtension/RiteDeviceActivityExtension.entitlements;
+				INFOPLIST_FILE = RiteDeviceActivityExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteDeviceActivityExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3BAC04533E0C16501FFB3D4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteShieldActionExtension/RiteShieldActionExtension.entitlements;
+				INFOPLIST_FILE = RiteShieldActionExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteShieldActionExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5370DD5DF77A9FB5E7D396C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteDeviceActivityExtension/RiteDeviceActivityExtension.entitlements;
+				INFOPLIST_FILE = RiteDeviceActivityExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteDeviceActivityExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5B14139B14F555B8CACA5E41 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -162,14 +767,13 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
 					"$(inherited)",
+					"DEBUG=1",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -177,25 +781,58 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
-		6D5C77902FBF55A50033DB9E /* Release */ = {
+		7371A2512F1E7415835A5689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteWidgetExtension/RiteWidgetExtension.entitlements;
+				INFOPLIST_FILE = RiteWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteWidgetExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		86F28C1B0ACF40E3D02536E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteShieldConfigurationExtension/RiteShieldConfigurationExtension.entitlements;
+				INFOPLIST_FILE = RiteShieldConfigurationExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteShieldConfigurationExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A4EB5F0DF9467022E3CF427B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -225,8 +862,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -234,100 +870,176 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				VALIDATE_PRODUCT = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
-		6D5C77922FBF55A50033DB9E /* Debug */ = {
+		B6C38A3B826B9A75DCE1D1AF /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				CODE_SIGN_ENTITLEMENTS = RiteShieldConfigurationExtension/RiteShieldConfigurationExtension.entitlements;
+				INFOPLIST_FILE = RiteShieldConfigurationExtension/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Akki.Rite;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteShieldConfigurationExtension;
+				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		6D5C77932FBF55A50033DB9E /* Release */ = {
+		C87E51E36E500A5E2D5053E1 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				CODE_SIGN_ENTITLEMENTS = RiteLiveActivity/RiteLiveActivity.entitlements;
+				INFOPLIST_FILE = RiteLiveActivity/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Akki.Rite;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteLiveActivity;
+				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
+		D331CC1B83FBA3788FCE6285 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Rite/Rite.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleURLTypes = "[[\"CFBundleURLSchemes\": [\"rite\"], \"CFBundleURLName\": \"com.rite\"]]";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scanning QR codes to complete rites.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Step count tracking and stillness detection for rites.";
+				INFOPLIST_KEY_UILaunchScreen = "[:]";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F3E9ED1B4EE6BB575703A2CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Rite/Rite.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleURLTypes = "[[\"CFBundleURLSchemes\": [\"rite\"], \"CFBundleURLName\": \"com.rite\"]]";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scanning QR codes to complete rites.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Step count tracking and stillness detection for rites.";
+				INFOPLIST_KEY_UILaunchScreen = "[:]";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F80DF81CC2CFCC31970836E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RiteLiveActivity/RiteLiveActivity.entitlements;
+				INFOPLIST_FILE = RiteLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rite.Rite.RiteLiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		6D5C777F2FBF55A20033DB9E /* Build configuration list for PBXProject "Rite" */ = {
+		13C0A8B89036B34A337B72B8 /* Build configuration list for PBXNativeTarget "RiteWidgetExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6D5C778F2FBF55A50033DB9E /* Debug */,
-				6D5C77902FBF55A50033DB9E /* Release */,
+				7371A2512F1E7415835A5689 /* Debug */,
+				054A34359A37BA434F5488E4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		6D5C77912FBF55A50033DB9E /* Build configuration list for PBXNativeTarget "Rite" */ = {
+		497E98B82CF0B4A3E36BCB27 /* Build configuration list for PBXNativeTarget "RiteDeviceActivityExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				6D5C77922FBF55A50033DB9E /* Debug */,
-				6D5C77932FBF55A50033DB9E /* Release */,
+				5370DD5DF77A9FB5E7D396C0 /* Debug */,
+				0A7E9B078AF65EBE840566B6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		69E2D43BC1BA5AB03563A8DE /* Build configuration list for PBXNativeTarget "RiteLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F80DF81CC2CFCC31970836E7 /* Debug */,
+				C87E51E36E500A5E2D5053E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7476D5D6DDE68DF81BA7373B /* Build configuration list for PBXProject "Rite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B14139B14F555B8CACA5E41 /* Debug */,
+				A4EB5F0DF9467022E3CF427B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		74F6D7FCDC1EC94CCC15520E /* Build configuration list for PBXNativeTarget "Rite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3E9ED1B4EE6BB575703A2CA /* Debug */,
+				D331CC1B83FBA3788FCE6285 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		75C0B9EB56159B23041F2F7B /* Build configuration list for PBXNativeTarget "RiteShieldActionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07E671CB439933D5845D4A2F /* Debug */,
+				3BAC04533E0C16501FFB3D4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C56CE8B731C4D8F0F61E707E /* Build configuration list for PBXNativeTarget "RiteShieldConfigurationExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6C38A3B826B9A75DCE1D1AF /* Debug */,
+				86F28C1B0ACF40E3D02536E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 6D5C777C2FBF55A10033DB9E /* Project object */;
+	rootObject = EB7C687DD2E156E7D7301955 /* Project object */;
 }
